@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+<script>
+const valorEntrada = prompt("Digite o tipo de entrada C, F ou K").toUpperCase();
+const valorSaida = prompt("Digite o tipo de saida, C, K, F").toUpperCase();
+let valor = Number(prompt("Digite a temperatura"));
+let resultado;
+
+if (valorEntrada === "C" & valorSaida === "F") {
+    resultado = (valor * 9/5) + 32;
+} else if (valorEntrada === "C" & valorSaida === "K") {
+    resultado = valor + 273.15;
+}else if (valorEntrada === "F" & valorSaida === "C") {
+    resultado = (valor - 32) * 5/9;
+}else if (valorEntrada === "F" & valorSaida === "K") {
+    resultado = ((valor - 32) * 5/9);
+} else if (valorEntrada === "K" & valorSaida === "C") {
+    resultado = ((valor - 32) * 5/9) + 273.15;
+}else if (valorEntrada === "K" & valorSaida === "F") {
+    resultado = ((valor - 273.15) * 9/5) + 32;
+} else {
+    resultado = valor;
+}
+document.write("Resultado:" + resultado.toFixed(2));
+</script>
+
+
+
+</body>
+</html>

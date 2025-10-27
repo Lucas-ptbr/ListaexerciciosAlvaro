@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+let valorCompra = Number(prompt("Digite o valor de compra do produto:"));
+let valorVenda;
+
+if (valorCompra < 20) {
+  valorVenda = valorCompra * 1.45; 
+} else {
+  valorVenda = valorCompra * 1.30; 
+}
+
+alert("Valor de venda: R$ " + valorVenda.toFixed(2));
+    </script>
+</body>
+</html>
